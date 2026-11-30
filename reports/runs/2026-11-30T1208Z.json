@@ -1,0 +1,133 @@
+{
+ "run_at": "2026-11-30T12:08Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.7,
+   "fail_streak": 24
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/",
+   "title": "La AEMPS informa sobre un posible riesgo de complicaciones neurológicas graves con sevoflurano en pacientes con ascendencia venezolana por línea materna",
+   "published": "2026-11-30",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 30 de noviembre de 2026 Categoría: medicamentos de uso humano, seguridad Referencia: MUH(FV), 05/2026 Se han notificado casos aislados de complicaciones neurológicas graves tras la exposición a este anestésico inhalatorio de uso hospitalario en niños y adultos portadores de la variante mitocondrial m.11232T>C del gen MT-ND4, con ascendencia venezolana por […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46835"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46835",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46835",
+    "relevance": "high",
+    "severity": 1,
+    "category": "safety_alert",
+    "english_title": "La AEMPS informa sobre un posible riesgo de complicaciones neurológicas graves con sevoflurano en pacientes con ascendencia venezolana por línea materna",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/medicines-and-healthcare-products-regulatory-agency-spending-over-25000-2026-to-2027",
+   "title": "Medicines and Healthcare products Regulatory Agency spending over £25,000: 2026 to 2027",
+   "published": "2026-11-30",
+   "updated": "2026-11-30T09:13:03Z",
+   "summary": "Information on Medicines and Healthcare products Regulatory Agency spending over £25,000.",
+   "extra": {
+    "native_id": "/government/publications/medicines-and-healthcare-products-regulatory-agency-spending-over-25000-2026-to-2027",
+    "format": "transparency"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/medicines-and-healthcare-products-regulatory-agency-spending-over-25000-2026-to-2027",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/medicines-and-healthcare-products-regulatory-agency-spending-over-25000-2026-to-2027",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medicines and Healthcare products Regulatory Agency spending over £25,000: 2026 to 2027",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
+   "title": "Clinical trials for medicines: Clinical Trial Protocol Checker",
+   "published": "2026-11-30",
+   "updated": "2026-11-30T09:00:01Z",
+   "summary": "Clinical Trial sponsors and their representatives can use this AI-powered tool to check their draft protocols for potential issues that could lead to Requests for Further Information (RFIs) prior to submission.",
+   "extra": {
+    "native_id": "/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Clinical trials for medicines: Clinical Trial Protocol Checker",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
