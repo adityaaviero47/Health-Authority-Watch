@@ -1,0 +1,411 @@
+{
+ "run_at": "2026-12-01T04:55Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 61.9,
+   "fail_streak": 25
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0184-2027\"",
+   "title": "Class II recall: shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "CGMP Deviations",
+   "extra": {
+    "native_id": "D-0184-2027",
+    "fda_class": "Class II",
+    "firm": "Advanced Cosmetic Research Laboratories, Inc."
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0184-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0184-2027",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Class II recall: shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"\"",
+   "title": "Not Yet Classified recall: Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Lack of Assurance of Steriliry: FDA inspection",
+   "extra": {
+    "native_id": "",
+    "fda_class": "Not Yet Classified",
+    "firm": "LEESAR, INC"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Not Yet Classified",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:https://api.fda.gov/drug/enforcement.json?search=recall_number:\"\"",
+   "assessment": {
+    "id": "fda_recalls:https://api.fda.gov/drug/enforcement.json?search=recall_number:\"\"",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Not Yet Classified recall: Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0190-2027\"",
+   "title": "Class II recall: Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial N",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Presence of Particulate Matter: presence of cellulose fiber",
+   "extra": {
+    "native_id": "D-0190-2027",
+    "fda_class": "Class II",
+    "firm": "American Regent, Inc."
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0190-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0190-2027",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Class II recall: Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial N",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0188-2027\"",
+   "title": "Class II recall: foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 2",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "cGMP Deviations.",
+   "extra": {
+    "native_id": "D-0188-2027",
+    "fda_class": "Class II",
+    "firm": "KM PHARMACEUTICAL CO., LTD."
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0188-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0188-2027",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Class II recall: foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 2",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0191-2027\"",
+   "title": "Class II recall: Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Lack of Assurance of Sterility",
+   "extra": {
+    "native_id": "D-0191-2027",
+    "fda_class": "Class II",
+    "firm": "B BRAUN MEDICAL INC"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0191-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0191-2027",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Class II recall: Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0193-2027\"",
+   "title": "Class II recall: Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054. NDC: 0480-5104-56",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+   "extra": {
+    "native_id": "D-0193-2027",
+    "fda_class": "Class II",
+    "firm": "Teva Pharmaceuticals USA, Inc"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0193-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0193-2027",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Class II recall: Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054. NDC: 0480-5104-56",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0183-2027\"",
+   "title": "Class II recall: Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -20",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Presence of Foreign Substance",
+   "extra": {
+    "native_id": "D-0183-2027",
+    "fda_class": "Class II",
+    "firm": "Unichem Pharmaceuticals USA Inc."
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0183-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0183-2027",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Class II recall: Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -20",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+   "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+   "published": "2026-11-30",
+   "updated": "",
+   "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
+   "title": "Opportunities for patients and the public to be involved in the work of the MHRA",
+   "published": "2026-11-30",
+   "updated": "2026-11-30T16:27:26Z",
+   "summary": "How we engage and involve patients and the public in our regulatory decision-making.",
+   "extra": {
+    "native_id": "/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Opportunities for patients and the public to be involved in the work of the MHRA",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-retira-todas-las-formulas-magistrales-esteriles-elaboradas-por-una-oficina-de-farmacia-en-valencia/",
+   "title": "La AEMPS retira todas las fórmulas magistrales estériles elaboradas por una oficina de farmacia en Valencia",
+   "published": "2026-11-30",
+   "updated": "",
+   "summary": "Generar pdf Fecha de publicación: 30 de noviembre de 2026 Categoría: medicamentos de uso humano, defectos de calidad Referencia: ICM (CONT), 13/2026 La Agencia ha ordenado la retirada de todas las fórmulas magistrales estériles elaboradas por la oficina de farmacia Luis Corbí de Valencia Las deficiencias encontradas en las condiciones de elaboración y control de […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46853"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46853",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46853",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "La AEMPS retira todas las fórmulas magistrales estériles elaboradas por una oficina de farmacia en Valencia",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0187-2027\"",
+   "title": "Class II recall: Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+   "extra": {
+    "native_id": "D-0187-2027",
+    "fda_class": "Class II",
+    "firm": "SUN PHARMACEUTICAL INDUSTRIES INC"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0187-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0187-2027",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class II recall: Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0186-2027\"",
+   "title": "Class II recall: Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle, Rx only, SUN PHARMA, NDC 47335-410-22.",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+   "extra": {
+    "native_id": "D-0186-2027",
+    "fda_class": "Class II",
+    "firm": "SUN PHARMACEUTICAL INDUSTRIES INC"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0186-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0186-2027",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class II recall: Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle, Rx only, SUN PHARMA, NDC 47335-410-22.",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
