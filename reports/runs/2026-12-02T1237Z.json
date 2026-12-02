@@ -1,0 +1,214 @@
+{
+ "run_at": "2026-12-02T12:37Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml: HTTP 404",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 0.2,
+   "fail_streak": 1
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.0,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 62.5,
+   "fail_streak": 26
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+   "title": "Field Safety Notices: 23 to 27 November 2026",
+   "published": "2026-12-02",
+   "updated": "2026-12-02T10:54:25Z",
+   "summary": "List of Field Safety Notices from 23 to 27 November 2026.",
+   "extra": {
+    "native_id": "/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Field Safety Notices: 23 to 27 November 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/covid-19-test-validation-approved-products",
+   "title": "COVID-19 test validation approved products",
+   "published": "2026-12-02",
+   "updated": "2026-12-02T09:20:13Z",
+   "summary": "Find out which COVID-19 test products have been approved.",
+   "extra": {
+    "native_id": "/government/publications/covid-19-test-validation-approved-products",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/covid-19-test-validation-approved-products",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/covid-19-test-validation-approved-products",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "COVID-19 test validation approved products",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+   "title": "Are you accidentally doubling up on your cold and flu medicines?",
+   "published": "2026-12-02",
+   "updated": "2026-12-02T09:00:01Z",
+   "summary": "UK medicines regulator suggests it’s time for a medicine cabinet check.",
+   "extra": {
+    "native_id": "/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Are you accidentally doubling up on your cold and flu medicines?",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+   "title": "Orphan registered medicinal products",
+   "published": "2026-12-01",
+   "updated": "2026-12-01T11:56:41Z",
+   "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+   "extra": {
+    "native_id": "/government/publications/orphan-registered-medicinal-products",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/orphan-registered-medicinal-products",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/orphan-registered-medicinal-products",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Orphan registered medicinal products",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/collections/mhra-conferences-and-events",
+   "title": "Conferences and events",
+   "published": "2026-12-01",
+   "updated": "2026-12-01T09:50:37Z",
+   "summary": "MHRA conferences and events",
+   "extra": {
+    "native_id": "/government/collections/mhra-conferences-and-events",
+    "format": "document_collection"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/collections/mhra-conferences-and-events",
+   "assessment": {
+    "id": "mhra_govuk:/government/collections/mhra-conferences-and-events",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Conferences and events",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/",
+   "title": "Boletín sobre Seguridad de Medicamentos de Uso Humano. Octubre de 2026",
+   "published": "2026-11-27",
+   "updated": "",
+   "summary": "Fecha de publicación: 27 de noviembre de 2026NIPO: 134-24-010-2 Actualización del 01 de diciembre de 2026: por error de la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) se ha corregido el texto la sección del principio activo Ibuprofeno, en el apartado de nueva información de seguridad procedente de la evaluación periódica de los datos […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46844"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46844",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46844",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Boletín sobre Seguridad de Medicamentos de Uso Humano. Octubre de 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
