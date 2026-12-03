@@ -1,0 +1,362 @@
+{
+ "run_at": "2026-12-03T16:49Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.7,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.8,
+   "fail_streak": 27
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+   "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+   "published": "2026-12-01",
+   "updated": "",
+   "summary": "Medline removes or corrects all brand beds & accessories due to fire, electrical overheating, entrapment & asphyxiation risks. Risk of serious injury or death.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+   "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+   "published": "2026-12-03",
+   "updated": "",
+   "summary": "Compact Medical removes and updates use instructions for certain ButterflyBVM devices due to development of holes in bellows.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
+   "title": "Reverse Central Venous Recanalization System Recall: Merit Medical Systems Removes Surfacer Inside-Out Access Catheter System",
+   "published": "2026-12-02",
+   "updated": "",
+   "summary": "The tip of the Surfacer Access Catheter’s introducer may separate and result in thrombosis, pulmonary embolus, and vascular damage during foreign body removal.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Reverse Central Venous Recanalization System Recall: Merit Medical Systems Removes Surfacer Inside-Out Access Catheter System",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+   "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+   "published": "2026-12-01",
+   "updated": "",
+   "summary": "The dialyzer connector may not be attached appropriately, resulting in leaking and potential blood loss.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+   "title": "Steriflush prefilled syringes supplied in Procedure Packs: stop using affected products and quarantine all remaining stock DSI/2026/015",
+   "published": "2026-12-03",
+   "updated": "2026-12-03T14:00:17Z",
+   "summary": "Sterisets Manufacturing S.A. have initiated a recall of Steriflush prefilled syringes as directed by the Portuguese competent authority Infarmed. This follows regulatory concerns identified during an inspection. Users should identify and quarantine all remaining stock.",
+   "extra": {
+    "native_id": "/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Steriflush prefilled syringes supplied in Procedure Packs: stop using affected products and quarantine all remaining stock DSI/2026/015",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/risk-based-approach-for-clinical-evidence-requirements-for-companion-diagnostics-cdx",
+   "title": "Risk-based approach for Clinical Evidence Requirements for Companion Diagnostics (CDx)",
+   "published": "2026-12-03",
+   "updated": "2026-12-03T13:31:00Z",
+   "summary": "This page provides guidance on the clinical evidence required to support Companion Diagnostics (CDx).",
+   "extra": {
+    "native_id": "/government/publications/risk-based-approach-for-clinical-evidence-requirements-for-companion-diagnostics-cdx",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/risk-based-approach-for-clinical-evidence-requirements-for-companion-diagnostics-cdx",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/risk-based-approach-for-clinical-evidence-requirements-for-companion-diagnostics-cdx",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Risk-based approach for Clinical Evidence Requirements for Companion Diagnostics (CDx)",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/consultations/mhra-consultation-on-statutory-fees-2026",
+   "title": "MHRA consultation on statutory fees (2026)",
+   "published": "2026-12-03",
+   "updated": "2026-12-03T12:00:06Z",
+   "summary": "Proposals for ongoing cost-recovery and to fund higher value services.",
+   "extra": {
+    "native_id": "/government/consultations/mhra-consultation-on-statutory-fees-2026",
+    "format": "consultation_outcome"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/consultations/mhra-consultation-on-statutory-fees-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/consultations/mhra-consultation-on-statutory-fees-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA consultation on statutory fees (2026)",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
+   "title": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
+   "published": "2026-12-03",
+   "updated": "2026-12-03T10:55:15Z",
+   "summary": "The Medicines and Healthcare products Regulatory Agency (MHRA) has appointed Professor Mary De Silva as its new Chief Strategy Officer, to oversee the delivery of its ambitious 2030 Strategy.",
+   "extra": {
+    "native_id": "/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/medicines-and-healthcare-products-regulatory-agency-gpc-spending-over-500-2026-27",
+   "title": "Medicines and Healthcare products Regulatory Agency GPC spending over £500: 2026-27",
+   "published": "2026-12-02",
+   "updated": "2026-12-02T17:40:45Z",
+   "summary": "HRA transactions over £500 made using the government procurement card (GPC).",
+   "extra": {
+    "native_id": "/government/publications/medicines-and-healthcare-products-regulatory-agency-gpc-spending-over-500-2026-27",
+    "format": "transparency"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/medicines-and-healthcare-products-regulatory-agency-gpc-spending-over-500-2026-27",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/medicines-and-healthcare-products-regulatory-agency-gpc-spending-over-500-2026-27",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medicines and Healthcare products Regulatory Agency GPC spending over £500: 2026-27",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/access-new-active-substance-nas-work-sharing-initiative",
+   "title": "Access, new active substance and biosimilar work sharing initiatives",
+   "published": "2026-12-02",
+   "updated": "2026-12-02T17:29:06Z",
+   "summary": "Information on applying for New Active Substance Work Sharing Initiative (NASWSI) and Biosimilar Work Sharing Initiative (BSWSI) assessments and list of approved products.",
+   "extra": {
+    "native_id": "/guidance/access-new-active-substance-nas-work-sharing-initiative",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/access-new-active-substance-nas-work-sharing-initiative",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/access-new-active-substance-nas-work-sharing-initiative",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Access, new active substance and biosimilar work sharing initiatives",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-entrada-en-vigor-de-la-nueva-legislacion-farmaceutica-de-la-ue-que-moderniza-el-marco-regulador-de-los-medicamentos/",
+   "title": "La AEMPS informa de la entrada en vigor de la nueva legislación farmacéutica de la UE, que moderniza el marco regulador de los medicamentos",
+   "published": "2026-12-03",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 03 de diciembre de 2026 Categoría: la AEMPS Referencia: AEMPS, 38/2026 La AEMPS ha participado de forma activa en el desarrollo de esta revisión que propone un marco regulador más moderno, ágil y eficiente La nueva legislación garantiza un acceso más rápido y equitativo a los medicamentos, impulsa la innovación, […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46876"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46876",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46876",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS informa de la entrada en vigor de la nueva legislación farmacéutica de la UE, que moderniza el marco regulador de los medicamentos",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-avanza-en-la-aplicacion-del-reglamento-europeo-de-evaluacion-de-tecnologias-sanitarias/",
+   "title": "La AEMPS avanza en la aplicación del Reglamento europeo de Evaluación de Tecnologías Sanitarias",
+   "published": "2026-12-03",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 03 de diciembre de 2026 Categoría: la AEMPS Referencia: AEMPS, 37/2026 El apoyo se ha centrado en la adaptación y el desarrollo de las evaluaciones clínicas conjuntas (ECC), el pilotaje del proceso PICO nacional y la elaboración de documentos de apoyo y materiales formativos El piloto del proceso PICO nacional […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46871"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46871",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46871",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS avanza en la aplicación del Reglamento europeo de Evaluación de Tecnologías Sanitarias",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
