@@ -1,0 +1,341 @@
+{
+ "run_at": "2026-12-04T13:43Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.0,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.7,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 61.8,
+   "fail_streak": 28
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+   "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+   "published": "2026-12-03",
+   "updated": "",
+   "summary": "Outset Medical is making three corrections to the Tablo Hemodialysis System due to risk of infection, delayed/missed treatment, and slip hazard.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/collections/advertising-investigations-by-mhra",
+   "title": "Advertising investigations by MHRA",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T13:05:40Z",
+   "summary": "Decisions made by MHRA on adverts reported to have breached the legislation on advertising medicines.",
+   "extra": {
+    "native_id": "/government/collections/advertising-investigations-by-mhra",
+    "format": "document_collection"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/collections/advertising-investigations-by-mhra",
+   "assessment": {
+    "id": "mhra_govuk:/government/collections/advertising-investigations-by-mhra",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Advertising investigations by MHRA",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/advertising-investigations-november-2026",
+   "title": "Advertising investigations: November 2026",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T13:05:35Z",
+   "summary": "Decisions made by MHRA on adverts reported to have breached the legislation on advertising medicines.",
+   "extra": {
+    "native_id": "/government/publications/advertising-investigations-november-2026",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/advertising-investigations-november-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/advertising-investigations-november-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Advertising investigations: November 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites",
+   "title": "Human and veterinary medicines: register of licensed manufacturing sites",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T12:11:45Z",
+   "summary": "The MHRA register of licensed manufacturing sites: manufacturer specials - human (MS) and manufacturer specials authorisation - veterinary (MANSA) only.",
+   "extra": {
+    "native_id": "/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Human and veterinary medicines: register of licensed manufacturing sites",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines",
+   "title": "Register of brokers authorised to deal in human medicines",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T12:11:44Z",
+   "summary": "Current listing of UK brokers authorised to broker human medicines, including company name, registration and address.",
+   "extra": {
+    "native_id": "/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines",
+    "format": "notice"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Register of brokers authorised to deal in human medicines",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences",
+   "title": "Medicines: new manufacturing and wholesale dealer licences",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T12:11:43Z",
+   "summary": "List of sites granted a manufacturer or wholesale dealer licence.",
+   "extra": {
+    "native_id": "/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medicines: new manufacturing and wholesale dealer licences",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences",
+   "title": "Medicines: terminated and cancelled manufacturing and wholesale dealer licences",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T12:11:42Z",
+   "summary": "UK companies who have their licence to manufacture or wholesale medicines terminated and cancelled.",
+   "extra": {
+    "native_id": "/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences",
+    "format": "notice"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medicines: terminated and cancelled manufacturing and wholesale dealer licences",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/human-and-veterinary-medicines-register-of-licensed-wholesale-distribution-sites",
+   "title": "Human medicines: register of licensed wholesale distribution sites",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T12:11:41Z",
+   "summary": "Department of Health and Social Care and MHRA register of licensed wholesale distribution sites (human).",
+   "extra": {
+    "native_id": "/government/publications/human-and-veterinary-medicines-register-of-licensed-wholesale-distribution-sites",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/human-and-veterinary-medicines-register-of-licensed-wholesale-distribution-sites",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/human-and-veterinary-medicines-register-of-licensed-wholesale-distribution-sites",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Human medicines: register of licensed wholesale distribution sites",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/human-medicines-register-of-electronic-export-certificates",
+   "title": "Human medicines: register of electronic export certificates",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T12:05:17Z",
+   "summary": "Department of Health and Social Care and MHRA register of electronic export certificates (human).",
+   "extra": {
+    "native_id": "/government/publications/human-medicines-register-of-electronic-export-certificates",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/human-medicines-register-of-electronic-export-certificates",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/human-medicines-register-of-electronic-export-certificates",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Human medicines: register of electronic export certificates",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+   "title": "Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T10:09:46Z",
+   "summary": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
+   "extra": {
+    "native_id": "/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+   "title": "Orphan registered medicinal products",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T09:18:21Z",
+   "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+   "extra": {
+    "native_id": "/government/publications/orphan-registered-medicinal-products",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/orphan-registered-medicinal-products",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/orphan-registered-medicinal-products",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Orphan registered medicinal products",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
