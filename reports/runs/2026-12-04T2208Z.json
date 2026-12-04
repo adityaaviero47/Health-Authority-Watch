@@ -1,0 +1,188 @@
+{
+ "run_at": "2026-12-04T22:08Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml: HTTP 404",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 0.1,
+   "fail_streak": 1
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.9,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 63.7,
+   "fail_streak": 29
+  }
+ ],
+ "changes": [
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/parallel-import-licences-granted-in-2026",
+   "title": "Parallel import licences granted in 2026",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T14:47:14Z",
+   "summary": "Parallel import licences granted in 2026.",
+   "extra": {
+    "native_id": "/government/publications/parallel-import-licences-granted-in-2026",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/parallel-import-licences-granted-in-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/parallel-import-licences-granted-in-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Parallel import licences granted in 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
+   "title": "Marketing authorisations granted in 2026",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T14:47:11Z",
+   "summary": "Marketing authorisations granted in 2026.",
+   "extra": {
+    "native_id": "/government/publications/marketing-authorisations-granted-in-2026",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/marketing-authorisations-granted-in-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/marketing-authorisations-granted-in-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Marketing authorisations granted in 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
+   "title": "MHRA investigation helps bring former councillor to justice over fraudulent Covid-19 testing lab",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T14:24:59Z",
+   "summary": "Former councillor Faisal Shoukat has been sentenced to three years and 10 months in prison following a complex investigation uncovering serious failings at a Covid-19 testing laboratory.",
+   "extra": {
+    "native_id": "/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA investigation helps bring former councillor to justice over fraudulent Covid-19 testing lab",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/advertising-investigations-november-2026",
+   "title": "Advertising investigations: November 2026",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T13:05:00Z",
+   "summary": "Decisions made by MHRA on adverts reported to have breached the legislation on advertising medicines.",
+   "extra": {
+    "native_id": "/government/publications/advertising-investigations-november-2026",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/advertising-investigations-november-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/advertising-investigations-november-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Advertising investigations: November 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/abierto-el-plazo-de-participacion-en-las-acciones-conjuntas-de-eu4health-correspondientes-a-su-plan-de-trabajo-2026/",
+   "title": "Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026",
+   "published": "2026-12-04",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 04 de diciembre de 2026 Categoría: la AEMPS Referencia: AEMPS, 39/2026 El Ministerio de Sanidad ha publicado el procedimiento de concurrencia competitiva para la participación en las acciones conjuntas incluidas en el plan de trabajo 2026 del programa EU4Health, destinado a financiar proyectos y acciones de salud pública de la […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46881"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46881",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46881",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}

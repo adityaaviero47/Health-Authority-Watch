@@ -1,32 +1,26 @@
-# Health Authority Watch: run 2026-12-04T13:43Z
+# Health Authority Watch: run 2026-12-04T22:08Z
 
-Classifier: `rules` · items tracked: 293
+Classifier: `rules` · items tracked: 295
 
 ## Source health
 
 | Source | Authority | Items | Time (s) | Status |
 |---|---|---|---|---|
-| fda_recalls | US FDA | 100 | 0.2 | OK |
-| fda_medwatch | US FDA | 20 | 0.0 | OK |
-| mhra_govuk | UK MHRA | 50 | 0.7 | OK |
-| aemps_es | Spain AEMPS | 30 | 1.2 | OK |
-| cdsco_notices | India CDSCO | 0 | 61.8 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+| fda_recalls | US FDA | 100 | 0.4 | OK |
+| fda_medwatch | US FDA | 0 | 0.1 | FAIL (collect failed: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml: HTTP 404; only 0 items (min 5)) x1 |
+| mhra_govuk | UK MHRA | 50 | 0.2 | OK |
+| aemps_es | Spain AEMPS | 30 | 0.9 | OK |
+| cdsco_notices | India CDSCO | 0 | 63.7 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/", waiting until "networkidle"
-; only 0 items (min 5)) x28 |
+; only 0 items (min 5)) x29 |
 
-## New and revised (11)
+## New and revised (5)
 
 | Severity | Relevance | Status | Authority | Title (English) | Why |
 |---|---|---|---|---|---|
-| 2 | medium | new | US FDA | [Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console](http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Advertising investigations by MHRA](https://www.gov.uk/government/collections/advertising-investigations-by-mhra) | keyword rule |
-| 2 | medium | new | UK MHRA | [Advertising investigations: November 2026](https://www.gov.uk/government/publications/advertising-investigations-november-2026) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Human and veterinary medicines: register of licensed manufacturing sites](https://www.gov.uk/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Register of brokers authorised to deal in human medicines](https://www.gov.uk/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Medicines: new manufacturing and wholesale dealer licences](https://www.gov.uk/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Medicines: terminated and cancelled manufacturing and wholesale dealer licences](https://www.gov.uk/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Human medicines: register of licensed wholesale distribution sites](https://www.gov.uk/government/publications/human-and-veterinary-medicines-register-of-licensed-wholesale-distribution-sites) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Human medicines: register of electronic export certificates](https://www.gov.uk/government/publications/human-medicines-register-of-electronic-export-certificates) | keyword rule |
-| 2 | medium | new | UK MHRA | [Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients](https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Orphan registered medicinal products](https://www.gov.uk/government/publications/orphan-registered-medicinal-products) | keyword rule |
+| 2 | medium | revised | UK MHRA | [Parallel import licences granted in 2026](https://www.gov.uk/government/publications/parallel-import-licences-granted-in-2026) | keyword rule |
+| 2 | medium | revised | UK MHRA | [Marketing authorisations granted in 2026](https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026) | keyword rule |
+| 2 | medium | new | UK MHRA | [MHRA investigation helps bring former councillor to justice over fraudulent Covid-19 testing lab](https://www.gov.uk/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab) | keyword rule |
+| 2 | medium | revised | UK MHRA | [Advertising investigations: November 2026](https://www.gov.uk/government/publications/advertising-investigations-november-2026) | keyword rule |
+| 2 | medium | new | Spain AEMPS | [Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026](https://www.aemps.gob.es/informa/abierto-el-plazo-de-participacion-en-las-acciones-conjuntas-de-eu4health-correspondientes-a-su-plan-de-trabajo-2026/) | keyword rule |
