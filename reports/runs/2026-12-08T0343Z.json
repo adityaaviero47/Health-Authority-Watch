@@ -1,0 +1,303 @@
+{
+ "run_at": "2026-12-08T03:43Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.5,
+   "fail_streak": 35
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0194-2027\"",
+   "title": "Class II recall: Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; D",
+   "published": "2026-12-02",
+   "updated": "",
+   "summary": "Presence of Foreign Substance: metal contamination identified as austenitic stainless steel",
+   "extra": {
+    "native_id": "D-0194-2027",
+    "fda_class": "Class II",
+    "firm": "Breckenridge Pharmaceutical, Inc."
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0194-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0194-2027",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Class II recall: Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; D",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
+   "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
+   "published": "2026-12-07",
+   "updated": "",
+   "summary": "2024 firmware issue caused unexpected error and shutdown in Luna G3 APAP devices; some devices may not have firmware update and should be replaced",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+   "title": "Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
+   "published": "2026-12-07",
+   "updated": "2026-12-07T14:48:09Z",
+   "summary": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
+   "extra": {
+    "native_id": "/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
+   "title": "Statement on Drug Safety Update for progestogen containing medicines",
+   "published": "2026-12-07",
+   "updated": "2026-12-07T14:17:20Z",
+   "summary": "The MHRA has issued a statement following updated safety advice for progestogen-containing medicines.",
+   "extra": {
+    "native_id": "/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
+    "format": "news_story"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Statement on Drug Safety Update for progestogen containing medicines",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+   "title": "Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products",
+   "published": "2026-12-07",
+   "updated": "2026-12-07T14:09:28Z",
+   "summary": "Large epidemiological studies have found a generally small increased risk of meningioma, a usually benign tumour of the meningeal tissue surrounding the brain and spinal cord, in association with some progestogen containing medicines, particularly following prolonged use for several years or at high doses.",
+   "extra": {
+    "native_id": "/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+    "format": "drug_safety_update"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+   "assessment": {
+    "id": "mhra_govuk:/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
+   "title": "Class 4 Medicines Defect Notification: Dawa Limited, Metronidazole 200mg Tablets, EL(26)A/53",
+   "published": "2026-12-07",
+   "updated": "2026-12-07T13:00:56Z",
+   "summary": "Dawa Limited have informed the MHRA that a small number of packs of Metronidazole 200 mg Tablets have been incorrectly packed with the Patient Information Leaflet (PIL) for Metronidazole 500 mg Tablets.",
+   "extra": {
+    "native_id": "/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Class 4 Medicines Defect Notification: Dawa Limited, Metronidazole 200mg Tablets, EL(26)A/53",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0195-2027\"",
+   "title": "Class II recall: Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columb",
+   "published": "2026-12-02",
+   "updated": "",
+   "summary": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
+   "extra": {
+    "native_id": "D-0195-2027",
+    "fda_class": "Class II",
+    "firm": "American Health Packaging"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0195-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0195-2027",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class II recall: Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columb",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0200-2027\"",
+   "title": "Class I recall: Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India f",
+   "published": "2026-11-25",
+   "updated": "",
+   "summary": "Presence of Particulate Matter: identified as glass",
+   "extra": {
+    "native_id": "D-0200-2027",
+    "fda_class": "Class I",
+    "firm": "Eugia US LLC"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class I",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0200-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0200-2027",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class I recall: Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India f",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
+   "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
+   "published": "2026-12-07",
+   "updated": "",
+   "summary": "Cardiosave intra-aortic balloon pump software version D.03 may trigger an Autofill Failure Alarm, interrupting therapy and risking hemodynamic instability.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
+    "relevance": "low",
+    "severity": 3,
+    "category": "other",
+    "english_title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
