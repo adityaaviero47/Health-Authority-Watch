@@ -1,0 +1,158 @@
+{
+ "run_at": "2026-12-09T15:21Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.5,
+   "fail_streak": 37
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+   "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
+   "published": "2026-12-08",
+   "updated": "",
+   "summary": "Gland Pharma Ltd., India, is voluntarily recalling two (2) batches of Phytonadione Injectable Emulsion, USP 10 mg/mL, single-dose ampul, 1 mL, to the user/hospital level. Gland’s U.S. distribution partner, Glenmark Pharmaceuticals Inc., USA, has received customer complaints regarding difficulty brea",
+   "extra": {
+    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/collections/latest-information-for-patients",
+   "title": "Latest information for patients",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T11:42:23Z",
+   "summary": "Latest news and press releases, information on meetings and events, public consultations and related patient safety information.",
+   "extra": {
+    "native_id": "/government/collections/latest-information-for-patients",
+    "format": "document_collection"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/collections/latest-information-for-patients",
+   "assessment": {
+    "id": "mhra_govuk:/government/collections/latest-information-for-patients",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Latest information for patients",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/medicines-apply-for-a-parallel-import-licence",
+   "title": "Medicines: apply for a parallel import licence",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T09:10:56Z",
+   "summary": "How to get a parallel import licence for your medicine in the UK, including pharmacovigilance requirements and submitting your application.",
+   "extra": {
+    "native_id": "/guidance/medicines-apply-for-a-parallel-import-licence",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/medicines-apply-for-a-parallel-import-licence",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/medicines-apply-for-a-parallel-import-licence",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medicines: apply for a parallel import licence",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/boletin-del-comite-de-medicamentos-de-uso-humano-noviembre-de-2026/",
+   "title": "Boletín del Comité de Medicamentos de Uso Humano. Noviembre de 2026",
+   "published": "2026-12-09",
+   "updated": "",
+   "summary": "Boletín del Comité de Medicamentos de Uso Humano. Noviembre 2026NIPO: 134-24-002-1 Información dirigida a profesionales sanitarios Índice Opiniones positivas para nuevos medicamentos Aumseqa (aumolertinib) – 55 mg comprimidos recubiertos con película Baxfendy (baxdrostat) – 1 y 2 mg comprimidos recubiertos con película Zybrivo (sintilimab) – 100 mg concentrado para solución para perfusión Cambios de interés […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46884"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46884",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46884",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Boletín del Comité de Medicamentos de Uso Humano. Noviembre de 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
