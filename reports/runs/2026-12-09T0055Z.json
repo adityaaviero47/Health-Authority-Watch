@@ -1,0 +1,264 @@
+{
+ "run_at": "2026-12-09T00:55Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.7,
+   "fail_streak": 36
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
+   "title": "Safe use of insulin pumps: important steps to prevent over- and under-infusion of insulin (DSI/2026/016)",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T13:59:54Z",
+   "summary": "The MHRA has received reports of serious harm following unintended over- and under-infusion of insulin associated with priming issues, blockages and insulin leakages. In certain circumstances, alerts may not be triggered.",
+   "extra": {
+    "native_id": "/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
+    "relevance": "high",
+    "severity": 1,
+    "category": "safety_alert",
+    "english_title": "Safe use of insulin pumps: important steps to prevent over- and under-infusion of insulin (DSI/2026/016)",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+   "title": "Orphan registered medicinal products",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T16:06:09Z",
+   "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+   "extra": {
+    "native_id": "/government/publications/orphan-registered-medicinal-products",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/orphan-registered-medicinal-products",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/orphan-registered-medicinal-products",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Orphan registered medicinal products",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
+   "title": "Field Safety Notices: 30 November to 4 December 2026",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T16:05:59Z",
+   "summary": "List of Field Safety Notices from 30 November to 4 December 2026.",
+   "extra": {
+    "native_id": "/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Field Safety Notices: 30 November to 4 December 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+   "title": "New MHRA guideline on use of real world data external control arms in clinical trials",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T12:33:12Z",
+   "summary": "MHRA has published a new guideline on the use of real-world data to form external control arms in clinical trials to support regulatory decisions.",
+   "extra": {
+    "native_id": "/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "New MHRA guideline on use of real world data external control arms in clinical trials",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/find-product-information-about-medicines",
+   "title": "Find product information about medicines",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T11:46:06Z",
+   "summary": "How to get information including patient information leaflets (PILs), details on how the medicine can be used (SPCs) and scientific reports (PARs).",
+   "extra": {
+    "native_id": "/guidance/find-product-information-about-medicines",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/find-product-information-about-medicines",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/find-product-information-about-medicines",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Find product information about medicines",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/mhra-real-world-evidence-knowledge-and-guidance",
+   "title": "MHRA Real-World Evidence: knowledge and guidance",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T11:00:06Z",
+   "summary": "Supporting guidance, publications and resources on the use of real-world data (RWD) and real-world evidence (RWE) in regulatory decision-making for medicines and medical devices in the UK.",
+   "extra": {
+    "native_id": "/government/publications/mhra-real-world-evidence-knowledge-and-guidance",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/mhra-real-world-evidence-knowledge-and-guidance",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/mhra-real-world-evidence-knowledge-and-guidance",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA Real-World Evidence: knowledge and guidance",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/consultations/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions",
+   "title": "MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T11:00:06Z",
+   "summary": "We invite feedback on the clarity and wording of our new draft guideline on the use of external control arms based on real-world data to support regulatory decisions.",
+   "extra": {
+    "native_id": "/government/consultations/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions",
+    "format": "consultation_outcome"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/consultations/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions",
+   "assessment": {
+    "id": "mhra_govuk:/government/consultations/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions",
+   "title": "MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions",
+   "published": "2026-12-08",
+   "updated": "2026-12-08T11:00:06Z",
+   "summary": "Points to consider when using real-world data in clinical studies",
+   "extra": {
+    "native_id": "/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}

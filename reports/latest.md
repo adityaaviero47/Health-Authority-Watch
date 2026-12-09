@@ -1,30 +1,29 @@
-# Health Authority Watch: run 2026-12-08T03:43Z
+# Health Authority Watch: run 2026-12-09T00:55Z
 
-Classifier: `rules` · items tracked: 303
+Classifier: `rules` · items tracked: 309
 
 ## Source health
 
 | Source | Authority | Items | Time (s) | Status |
 |---|---|---|---|---|
-| fda_recalls | US FDA | 100 | 0.3 | OK |
-| fda_medwatch | US FDA | 20 | 0.1 | OK |
-| mhra_govuk | UK MHRA | 50 | 0.3 | OK |
+| fda_recalls | US FDA | 100 | 0.4 | OK |
+| fda_medwatch | US FDA | 20 | 0.3 | OK |
+| mhra_govuk | UK MHRA | 50 | 0.4 | OK |
 | aemps_es | Spain AEMPS | 30 | 1.2 | OK |
-| cdsco_notices | India CDSCO | 0 | 60.5 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+| cdsco_notices | India CDSCO | 0 | 60.7 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/", waiting until "networkidle"
-; only 0 items (min 5)) x35 |
+; only 0 items (min 5)) x36 |
 
-## New and revised (9)
+## New and revised (8)
 
 | Severity | Relevance | Status | Authority | Title (English) | Why |
 |---|---|---|---|---|---|
-| 1 | high | new | US FDA | [Class II recall: Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; D](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0194-2027") | keyword rule |
-| 2 | medium | new | US FDA | [Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices](http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients](https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines) | keyword rule |
-| 2 | medium | new | UK MHRA | [Statement on Drug Safety Update for progestogen containing medicines](https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines) | keyword rule |
-| 2 | medium | new | UK MHRA | [Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products](https://www.gov.uk/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products) | keyword rule |
-| 2 | medium | new | UK MHRA | [Class 4 Medicines Defect Notification: Dawa Limited, Metronidazole 200mg Tablets, EL(26)A/53](https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53) | keyword rule |
-| 3 | low | new | US FDA | [Class II recall: Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columb](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0195-2027") | keyword rule |
-| 3 | low | new | US FDA | [Class I recall: Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India f](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0200-2027") | keyword rule |
-| 3 | low | new | US FDA | [Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump](http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave) | keyword rule |
+| 1 | high | new | UK MHRA | [Safe use of insulin pumps: important steps to prevent over- and under-infusion of insulin (DSI/2026/016)](https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016) | keyword rule |
+| 2 | medium | revised | UK MHRA | [Orphan registered medicinal products](https://www.gov.uk/government/publications/orphan-registered-medicinal-products) | keyword rule |
+| 2 | medium | new | UK MHRA | [Field Safety Notices: 30 November to 4 December 2026](https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026) | keyword rule |
+| 2 | medium | new | UK MHRA | [New MHRA guideline on use of real world data external control arms in clinical trials](https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials) | keyword rule |
+| 2 | medium | revised | UK MHRA | [Find product information about medicines](https://www.gov.uk/guidance/find-product-information-about-medicines) | keyword rule |
+| 2 | medium | new | UK MHRA | [MHRA Real-World Evidence: knowledge and guidance](https://www.gov.uk/government/publications/mhra-real-world-evidence-knowledge-and-guidance) | keyword rule |
+| 2 | medium | new | UK MHRA | [MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions](https://www.gov.uk/government/consultations/mhra-guideline-on-the-use-of-external-control-arms-based-on-real-world-data-to-support-regulatory-decisions) | keyword rule |
+| 2 | medium | new | UK MHRA | [MHRA guidance on the use of real-world data in clinical studies to support regulatory decisions](https://www.gov.uk/government/publications/mhra-guidance-on-the-use-of-real-world-data-in-clinical-studies-to-support-regulatory-decisions) | keyword rule |
