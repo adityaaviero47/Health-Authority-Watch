@@ -1,0 +1,213 @@
+{
+ "run_at": "2026-12-10T17:11Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.5,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml: HTTP 404",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 0.0,
+   "fail_streak": 1
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.5,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 63.5,
+   "fail_streak": 38
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+   "title": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
+   "published": "2026-12-10",
+   "updated": "2026-12-10T12:43:50Z",
+   "summary": "Taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body. It works by blocking the activity of an abnormal protein that cause cancer cells to grow uncontrollably, helping to slow or stop cancer growth.",
+   "extra": {
+    "native_id": "/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/notify-mhra-about-a-clinical-investigation-for-a-medical-device",
+   "title": "Clinical investigations for medical devices",
+   "published": "2026-12-10",
+   "updated": "2026-12-10T10:22:38Z",
+   "summary": "How to notify the MHRA of your intention to carry out a clinical investigation for medical devices.",
+   "extra": {
+    "native_id": "/guidance/notify-mhra-about-a-clinical-investigation-for-a-medical-device",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/notify-mhra-about-a-clinical-investigation-for-a-medical-device",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/notify-mhra-about-a-clinical-investigation-for-a-medical-device",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Clinical investigations for medical devices",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+   "title": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T16:29:57Z",
+   "summary": "Parents and caregivers should not use heated or frozen tummy belts and wraps on babies following reports of serious burns, tissue injury or hypothermia.",
+   "extra": {
+    "native_id": "/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
+   "title": "Do not use heated or frozen tummy belts for baby colic: risk of serious burns (DSI/2026/017)",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T16:17:51Z",
+   "summary": "Parents and caregivers should not use heated or frozen tummy belts on babies, including for the relief of colic, wind, reflux or associated discomfort. Suppliers must immediately cease sale and supply of these products.",
+   "extra": {
+    "native_id": "/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Do not use heated or frozen tummy belts for baby colic: risk of serious burns (DSI/2026/017)",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-participa-en-la-conferencia-de-clausura-del-proyecto-chessmen-en-lisboa/",
+   "title": "La AEMPS participa en la conferencia de clausura del proyecto CHESSMEN en Lisboa",
+   "published": "2026-12-10",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación 10 de diciembre de 2026 Categoría: medicamentos de uso humano, problemas de suministro Referencia: ICM (CONT), 14/2026 El encuentro ha permitido presentar los principales resultados de la acción conjunta y debatir su aplicación en las prácticas nacionales y europeas para mejorar la disponibilidad de medicamentos La Agencia ha liderado el […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46890"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46890",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46890",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS participa en la conferencia de clausura del proyecto CHESSMEN en Lisboa",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/el-consejo-de-la-ue-respalda-el-texto-de-compromiso-para-simplificar-los-reglamentos-de-productos-sanitarios-e-impulsar-la-competitividad-y-la-innovacion/",
+   "title": "El Consejo de la UE respalda el texto de compromiso para simplificar los reglamentos de productos sanitarios e impulsar la competitividad y la innovación",
+   "published": "2026-12-09",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 09 de diciembre de 2026 Categoría: productos sanitarios Referencia: PS, 51/2026 Esta propuesta de modificación regulatoria tiene por objeto simplificar los reglamentos de los productos sanitarios y productos sanitarios in vitro sin comprometer la seguridad de los pacientes El texto incluye medidas como la reducción de procedimientos y cargas para […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46886"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46886",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46886",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "El Consejo de la UE respalda el texto de compromiso para simplificar los reglamentos de productos sanitarios e impulsar la competitividad y la innovación",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
