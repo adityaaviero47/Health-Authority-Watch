@@ -1,0 +1,184 @@
+{
+ "run_at": "2026-12-11T18:35Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.6,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.4,
+   "fail_streak": 39
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/advice-for-retailers-and-producers",
+   "title": "E-cigarette and vape advice for retailers / producers",
+   "published": "2026-12-11",
+   "updated": "2026-12-11T14:16:49Z",
+   "summary": "The MHRA provides advice for Retailers and Producers of e-cigarette / vape products.",
+   "extra": {
+    "native_id": "/government/publications/advice-for-retailers-and-producers",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/advice-for-retailers-and-producers",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/advice-for-retailers-and-producers",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "E-cigarette and vape advice for retailers / producers",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "title": "MHRA seeks views on software and AI medical devices improvements",
+   "published": "2026-12-11",
+   "updated": "2026-12-11T10:01:47Z",
+   "summary": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission's recommendations.",
+   "extra": {
+    "native_id": "/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA seeks views on software and AI medical devices improvements",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
+   "title": "Draft guidance on Predetermined Change Control Plans (PCCPs)",
+   "published": "2026-12-11",
+   "updated": "2026-12-11T09:30:05Z",
+   "summary": "MHRA are seeking views on this new draft guidance for software-enabled medical devices and in vitro diagnostic devices.",
+   "extra": {
+    "native_id": "/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
+    "format": "open_consultation"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
+   "assessment": {
+    "id": "mhra_govuk:/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Draft guidance on Predetermined Change Control Plans (PCCPs)",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/reunion-del-comite-de-medicamentos-veterinarios-de-diciembre-de-2026/",
+   "title": "Reunión del Comité de Medicamentos Veterinarios de diciembre de 2026",
+   "published": "2026-12-11",
+   "updated": "",
+   "summary": "Generar pdf Fecha de publicación: 11 de diciembre de 2026 Categoría: medicamentos veterinarios, CODEM VET Referencia: MVET (CODEM VET) 11/2026 El CODEM-VET estudió varias solicitudes de autorización de comercialización que, por no haber finalizado el plazo de tramitación, no pueden aún hacerse públicas La próxima reunión tendrá lugar el 13 de enero de 2027 El […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46895"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46895",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46895",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Reunión del Comité de Medicamentos Veterinarios de diciembre de 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/reunion-del-comite-de-medicamentos-de-uso-humano-de-diciembre-de-2026/",
+   "title": "Reunión del Comité de Medicamentos de Uso Humano de diciembre de 2026",
+   "published": "2026-12-11",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 11 de diciembre de 2026 Categoría: medicamentos de uso humano Referencia: MUH (CMH), 11/2026 En esta nota informativa se enumeran los nuevos medicamentos de los que el CMH informó favorablemente en su última reunión La próxima reunión del CMH tendrá lugar el 19 de enero de 2027 El Comité de […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46893"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46893",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46893",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Reunión del Comité de Medicamentos de Uso Humano de diciembre de 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
