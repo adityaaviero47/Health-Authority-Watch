@@ -1,0 +1,212 @@
+{
+ "run_at": "2026-12-14T17:54Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.6,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.8,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.5,
+   "fail_streak": 42
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+   "title": "New medical device regulations to strengthen patient safety laid before Parliament",
+   "published": "2026-12-14",
+   "updated": "2026-12-14T17:48:18Z",
+   "summary": "Patients will benefit from stronger safety requirements and better information about medical devices under new regulations laid before Parliament today (14 December).",
+   "extra": {
+    "native_id": "/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+    "format": "news_story"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "New medical device regulations to strengthen patient safety laid before Parliament",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/collections/digital-mental-health-technology",
+   "title": "Digital Mental Health Technology",
+   "published": "2026-12-14",
+   "updated": "2026-12-14T12:04:34Z",
+   "summary": "Wellcome have funded the MHRA and NICE to focus on clarifying effective regulation and evaluation of digital mental health technology (DMHT).",
+   "extra": {
+    "native_id": "/government/collections/digital-mental-health-technology",
+    "format": "document_collection"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/collections/digital-mental-health-technology",
+   "assessment": {
+    "id": "mhra_govuk:/government/collections/digital-mental-health-technology",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Digital Mental Health Technology",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
+   "title": "Medicines: get scientific advice from the MHRA",
+   "published": "2026-12-14",
+   "updated": "2026-12-14T11:59:09Z",
+   "summary": "A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved.",
+   "extra": {
+    "native_id": "/guidance/medicines-get-scientific-advice-from-mhra",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/medicines-get-scientific-advice-from-mhra",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/medicines-get-scientific-advice-from-mhra",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medicines: get scientific advice from the MHRA",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+   "title": "UK leads world towards personalised mRNA cancer therapies with new framework",
+   "published": "2026-12-14",
+   "updated": "2026-12-14T11:26:37Z",
+   "summary": "New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly.",
+   "extra": {
+    "native_id": "/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "UK leads world towards personalised mRNA cancer therapies with new framework",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/individualised-mrna-cancer-immunotherapies",
+   "title": "Individualised mRNA cancer immunotherapies",
+   "published": "2026-12-14",
+   "updated": "2026-12-14T10:00:03Z",
+   "summary": "Addressing some of the specific regulatory and scientific challenges posed by individualised mRNA cancer immunotherapies.",
+   "extra": {
+    "native_id": "/government/publications/individualised-mrna-cancer-immunotherapies",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/individualised-mrna-cancer-immunotherapies",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/individualised-mrna-cancer-immunotherapies",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Individualised mRNA cancer immunotherapies",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+   "title": "Class 2 Medicines Recall: Ennogen IP Ltd., UNIPHYLLIN 200mg prolonged release tablets, EL(26)A/54",
+   "published": "2026-12-14",
+   "updated": "2026-12-14T13:31:10Z",
+   "summary": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release.",
+   "extra": {
+    "native_id": "/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class 2 Medicines Recall: Ennogen IP Ltd., UNIPHYLLIN 200mg prolonged release tablets, EL(26)A/54",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
