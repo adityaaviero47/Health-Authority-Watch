@@ -5,12 +5,12 @@
   "items": 30,
   "ok": true,
   "problems": [],
-  "seconds": 0.8,
+  "seconds": 1.0,
   "source": "aemps_es"
  },
  "cdsco_notices": {
   "authority": "India CDSCO",
-  "fail_streak": 42,
+  "fail_streak": 43,
   "items": 0,
   "ok": false,
   "problems": [
@@ -44,7 +44,7 @@
   "items": 50,
   "ok": true,
   "problems": [],
-  "seconds": 0.3,
+  "seconds": 0.8,
   "source": "mhra_govuk"
  }
 }

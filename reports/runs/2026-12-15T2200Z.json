@@ -1,0 +1,355 @@
+{
+ "run_at": "2026-12-15T22:00Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.6,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.8,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.0,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.5,
+   "fail_streak": 43
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"N/A\"",
+   "title": "Not Yet Classified recall: Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Ph",
+   "published": "2026-12-09",
+   "updated": "",
+   "summary": "Defective Container: Glass ampul shatters when being opened.",
+   "extra": {
+    "native_id": "N/A",
+    "fda_class": "Not Yet Classified",
+    "firm": "GLENMARK PHARMACEUTICALS INC"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Not Yet Classified",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:N/A",
+   "assessment": {
+    "id": "fda_recalls:N/A",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Not Yet Classified recall: Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Ph",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
+   "title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
+   "published": "2026-12-15",
+   "updated": "",
+   "summary": "The ECLIPTIS LAA exclusion system clip may be displaced or detach, which could require surgical intervention and increase the risk of stroke and cardiac injury.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
+   "title": "B. Braun Medical Inc. Issues Nationwide Recall of Certain B3 Low Volume Bloodlines Due to Potential Blood Leakage",
+   "published": "2026-12-14",
+   "updated": "",
+   "summary": "FOR IMMEDIATE RELEASE – December 14, 2026– Bethlehem, PA, B. Braun Medical Inc. is recalling 11 lots of B3 Low Volume Bloodlines, product codes B3-3632M3705 (Low Vol, No Chamber 2.6mm Pump Segment) and B3-4630M4705 (Low Vol, No Chamber 4.8mm Pump Segment), to the hospital/healthcare facility level",
+   "extra": {
+    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "B. Braun Medical Inc. Issues Nationwide Recall of Certain B3 Low Volume Bloodlines Due to Potential Blood Leakage",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
+   "title": "Field Safety Notices: 07 to 11 December 2026",
+   "published": "2026-12-15",
+   "updated": "2026-12-15T15:56:06Z",
+   "summary": "List of Field Safety Notices from 07 to 11 December 2026.",
+   "extra": {
+    "native_id": "/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Field Safety Notices: 07 to 11 December 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+   "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
+   "published": "2026-12-15",
+   "updated": "2026-12-15T15:50:48Z",
+   "summary": "Atybry is an inhaled medicine used to treat pulmonary hypertension associated with interstitial lung disease, helping patients improve their ability to exercise.",
+   "extra": {
+    "native_id": "/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+   "title": "MHRA published its Business Plan for 2026/2027",
+   "published": "2026-12-15",
+   "updated": "2026-12-15T14:18:17Z",
+   "summary": "MHRA embraces new technology to support innovation and get treatments to patients faster.",
+   "extra": {
+    "native_id": "/government/news/mhra-published-its-business-plan-for-20262027",
+    "format": "news_story"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/mhra-published-its-business-plan-for-20262027",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/mhra-published-its-business-plan-for-20262027",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA published its Business Plan for 2026/2027",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/mhra-business-plan-2026-to-2027",
+   "title": "MHRA Business Plan: 2026 to 2027",
+   "published": "2026-12-15",
+   "updated": "2026-12-15T14:00:03Z",
+   "summary": "The Medicines and Healthcare products Regulatory Agency (MHRA) Business Plan 2026 to 2027 sets out priorities, commitments and progress in delivering the MHRA 2030 Strategy.",
+   "extra": {
+    "native_id": "/government/publications/mhra-business-plan-2026-to-2027",
+    "format": "corporate_report"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/mhra-business-plan-2026-to-2027",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/mhra-business-plan-2026-to-2027",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA Business Plan: 2026 to 2027",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/mhra-corporate-plan-2023-to-2026",
+   "title": "MHRA Corporate Plan: 2023 to 2026 and Business Plan: 2025 to 2026",
+   "published": "2026-12-15",
+   "updated": "2026-12-15T14:00:03Z",
+   "summary": "These reports outlined the MHRA’s Corporate and Business Plans, detailing the agency's strategic direction in 2023 to 2026.",
+   "extra": {
+    "native_id": "/government/publications/mhra-corporate-plan-2023-to-2026",
+    "format": "corporate_report"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/mhra-corporate-plan-2023-to-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/mhra-corporate-plan-2023-to-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA Corporate Plan: 2023 to 2026 and Business Plan: 2025 to 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+   "title": "Medical devices given exceptional use authorisations",
+   "published": "2026-12-15",
+   "updated": "2026-12-15T13:00:33Z",
+   "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
+   "extra": {
+    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/medical-devices-given-exceptional-use-authorisations",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medical devices given exceptional use authorisations",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0197-2027\"",
+   "title": "Class II recall: Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Su",
+   "published": "2026-12-09",
+   "updated": "",
+   "summary": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
+   "extra": {
+    "native_id": "D-0197-2027",
+    "fda_class": "Class II",
+    "firm": "Evaric Pharmaceuticals Inc."
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class II",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0197-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0197-2027",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class II recall: Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Su",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_recalls",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0196-2027\"",
+   "title": "Class I recall: 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations, UPC 1 91645 85271 7",
+   "published": "2026-12-09",
+   "updated": "",
+   "summary": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+   "extra": {
+    "native_id": "D-0196-2027",
+    "fda_class": "Class I",
+    "firm": "Game Changer Products, LLC"
+   },
+   "watch": {
+    "status": "Ongoing",
+    "classification": "Class I",
+    "termination_date": ""
+   },
+   "item_id": "fda_recalls:D-0196-2027",
+   "assessment": {
+    "id": "fda_recalls:D-0196-2027",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class I recall: 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations, UPC 1 91645 85271 7",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
