@@ -1,0 +1,132 @@
+{
+ "run_at": "2026-12-16T13:41Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.7,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.0,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.8,
+   "fail_streak": 44
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11-injection",
+   "title": "Dechra Veterinary Products, LLC Recalls Eighteen Lots of Tzed® (Tiletamine and Zolazepam [A1.1] for Injection), 100 mg/mL, 5 mL Vials For Use in Dogs and Cats Due to Potential Presence of Particulate Matter",
+   "published": "2026-12-01",
+   "updated": "",
+   "summary": "BOSTON, Massachusetts, December 1, 2026: Dechra Veterinary Products, LLC is recalling eighteen lots of Tzed® (tiletamine and zolazepam for injection), 100mg/mL, 5 mL vials for use in dogs and cats at the wholesale, distributor, and veterinary clinic level. This recall is being initiated due to a pot",
+   "extra": {
+    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11-injection"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11-injection",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11-injection",
+    "relevance": "high",
+    "severity": 1,
+    "category": "recall",
+    "english_title": "Dechra Veterinary Products, LLC Recalls Eighteen Lots of Tzed® (Tiletamine and Zolazepam [A1.1] for Injection), 100 mg/mL, 5 mL Vials For Use in Dogs and Cats Due to Potential Presence of Particulate Matter",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-ema-nomina-a-maria-jesus-lamas-diaz-como-su-nueva-directora-ejecutiva/",
+   "title": "La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva",
+   "published": "2026-12-16",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 16 de diciembre de 2026 Categoría: la AEMPS Referencia: AEMPS, 40/2026 La actual directora de la AEMPS ha obtenido la mayoría de los votos del Consejo de Administración de la EMA para convertirse en su próxima directora ejecutiva a partir de mayo de 2027 El procedimiento, gestionado por la CE, […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46898"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46898",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46898",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+   "title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
+   "published": "2026-12-16",
+   "updated": "2026-12-16T10:00:06Z",
+   "summary": "Ascend Laboratories UK Ltd is recalling the Varenicline product as a precautionary measure due to low dissolution results that were identified during stability testing.",
+   "extra": {
+    "native_id": "/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
