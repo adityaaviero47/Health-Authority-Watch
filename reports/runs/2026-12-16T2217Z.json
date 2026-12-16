@@ -1,0 +1,134 @@
+{
+ "run_at": "2026-12-16T22:17Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.5,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.6,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.0,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.5,
+   "fail_streak": 45
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+   "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
+   "published": "2026-12-16",
+   "updated": "2026-12-16T15:44:50Z",
+   "summary": "Xeal Pharmaceuticals has informed the MHRA of a manufacturing formulation error affecting the strength of its unlicensed ketamine oral solution.",
+   "extra": {
+    "native_id": "/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
+   "title": "Marketing authorisations granted in 2026",
+   "published": "2026-12-16",
+   "updated": "2026-12-16T13:49:56Z",
+   "summary": "Marketing authorisations granted in 2026.",
+   "extra": {
+    "native_id": "/government/publications/marketing-authorisations-granted-in-2026",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/marketing-authorisations-granted-in-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/marketing-authorisations-granted-in-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Marketing authorisations granted in 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/parallel-import-licences-granted-in-2026",
+   "title": "Parallel import licences granted in 2026",
+   "published": "2026-12-16",
+   "updated": "2026-12-16T13:49:55Z",
+   "summary": "Parallel import licences granted in 2026.",
+   "extra": {
+    "native_id": "/government/publications/parallel-import-licences-granted-in-2026",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/parallel-import-licences-granted-in-2026",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/parallel-import-licences-granted-in-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Parallel import licences granted in 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
