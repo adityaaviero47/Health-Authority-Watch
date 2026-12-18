@@ -1,0 +1,187 @@
+{
+ "run_at": "2026-12-18T19:12Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml: HTTP 401",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 0.3,
+   "fail_streak": 1
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.6,
+   "fail_streak": 49
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+   "title": "Eat, drink and be wary: stay safe this festive season",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T09:30:07Z",
+   "summary": "The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink safety advice for people who take medicines or use medical devices.",
+   "extra": {
+    "native_id": "/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Eat, drink and be wary: stay safe this festive season",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-implementacion-de-la-primera-fase-de-la-informacion-electronica-de-producto-epi-en-la-ue/",
+   "title": "La AEMPS informa de la implementación de la primera fase de la información eléctronica de producto (ePI) en la UE",
+   "published": "2026-12-18",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 18 de diciembre de 2024 Categoría: medicamentos de uso humano Referencia: MUH, 14/2026 La EMA, la HMA y la CE anuncian el inicio de presentaciones voluntarias del ePI en vacunas autorizadas mediante procedimiento centralizado Las compañías farmacéuticas ya pueden crear y presentar el ePI voluntario para vacunas La Agencia Europea […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46931"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46931",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46931",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS informa de la implementación de la primera fase de la información eléctronica de producto (ePI) en la UE",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-actualiza-la-higea-herramienta-de-informacion-farmacogenomica/",
+   "title": "La AEMPS actualiza la HIGEA (Herramienta de Información Farmacogenómica)",
+   "published": "2026-12-18",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 22 de diciembre de 2026 Categoría: medicamentos de uso humano Referencia: MUH, 13/2026 Se incorporan los niveles de recomendación para facilitar la interpretación de la información farmacogenómica. La actualización incluye nuevas autorizaciones y cambios en fichas técnicas desde julio de 2025. La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46925"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46925",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46925",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS actualiza la HIGEA (Herramienta de Información Farmacogenómica)",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+   "title": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T13:06:26Z",
+   "summary": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release.",
+   "extra": {
+    "native_id": "/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+   "title": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T12:45:33Z",
+   "summary": "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than expected drug release.",
+   "extra": {
+    "native_id": "/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+    "relevance": "low",
+    "severity": 3,
+    "category": "recall",
+    "english_title": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
