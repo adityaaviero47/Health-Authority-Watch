@@ -1,4 +1,4 @@
-# Health Authority Watch: run 2026-12-19T18:42Z
+# Health Authority Watch: run 2026-12-20T08:39Z
 
 Classifier: `rules` · items tracked: 357
 
@@ -8,12 +8,12 @@ Classifier: `rules` · items tracked: 357
 |---|---|---|---|---|
 | fda_recalls | US FDA | 100 | 0.3 | OK |
 | fda_medwatch | US FDA | 20 | 0.1 | OK |
-| mhra_govuk | UK MHRA | 50 | 0.7 | OK |
-| aemps_es | Spain AEMPS | 30 | 1.3 | OK |
-| cdsco_notices | India CDSCO | 0 | 60.5 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+| mhra_govuk | UK MHRA | 50 | 0.3 | OK |
+| aemps_es | Spain AEMPS | 30 | 1.2 | OK |
+| cdsco_notices | India CDSCO | 0 | 60.6 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/", waiting until "networkidle"
-; only 0 items (min 5)) x51 |
+; only 0 items (min 5)) x52 |
 
 ## New and revised (0)
 
