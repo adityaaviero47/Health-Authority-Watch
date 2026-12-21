@@ -1,25 +1,60 @@
-# Health Authority Watch: run 2026-12-21T09:30Z
+# Health Authority Watch: run 2026-12-21T22:11Z
 
-Classifier: `rules` · items tracked: 358
+Classifier: `rules` · items tracked: 394
 
 ## Source health
 
 | Source | Authority | Items | Time (s) | Status |
 |---|---|---|---|---|
-| fda_recalls | US FDA | 100 | 0.1 | OK |
-| fda_medwatch | US FDA | 20 | 0.1 | OK |
-| mhra_govuk | UK MHRA | 50 | 0.2 | OK |
-| aemps_es | Spain AEMPS | 30 | 1.3 | OK |
-| cdsco_notices | India CDSCO | 0 | 60.7 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+| fda_recalls | US FDA | 100 | 0.5 | OK |
+| fda_medwatch | US FDA | 20 | 0.2 | OK |
+| mhra_govuk | UK MHRA | 50 | 0.7 | OK |
+| aemps_es | Spain AEMPS | 30 | 1.1 | OK |
+| cdsco_notices | India CDSCO | 0 | 60.5 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/", waiting until "networkidle"
-; only 0 items (min 5)) x54 |
+; only 0 items (min 5)) x55 |
 
-## New and revised (4)
+## New and revised (39)
 
 | Severity | Relevance | Status | Authority | Title (English) | Why |
 |---|---|---|---|---|---|
-| 1 | high | new | Spain AEMPS | [La AEMPS publica su primer Informe Anual de Vigilancia de Productos Sanitarios, con un aumento del 13 % de los incidentes notificados en 2025](https://www.aemps.gob.es/informa/la-aemps-publica-su-primer-informe-anual-de-vigilancia-de-productos-sanitarios-con-un-aumento-del-13-de-los-incidentes-notificados-en-2025/) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Medical devices given exceptional use authorisations](https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations) | keyword rule |
-| 2 | medium | revised | UK MHRA | [Clinical trials for medicines: modifying a clinical trial approval](https://www.gov.uk/guidance/clinical-trials-for-medicines-modifying-a-clinical-trial-approval) | keyword rule |
-| 2 | medium | revised | Spain AEMPS | [La AEMPS actualiza la HIGEA (Herramienta de Información Farmacogenómica)](https://www.aemps.gob.es/informa/la-aemps-actualiza-la-higea-herramienta-de-informacion-farmacogenomica/) | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug,](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0225-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapolis, I](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0213-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden Prair](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0216-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0218-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Limited Mandideep, India; Distributed by: Bryant Ranch, Burbank, CA 91504; NDC: 63](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0208-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Bryant Ranch, Burbank, CA 91504, NDC: 6362](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0207-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay"safe Exchange Set, 2,500 mL Single dose bag, Sterile and N](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0199-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefadroxil, 500 mg capsules, 20 count, Rx only, Manufactured By: Lupin Limited Manideep, India; Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320. NDC 63](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0217-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cephalexin 500mg, capsules, 28-count bottle, Rx only, Manufactured by: Aurobindo Pharma Limited, Hyderabad, 500 032, India, Distributed By: Redpharm Drug Eden P](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0222-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/Low Calcium and Attached stay safe Exchange Set, 2,000 mL Single dose bag, Sterile and No](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0198-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Rising Health LLC, Saddlebrook, NJ, 07663, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0219-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Ibuprofen Tablets, USP 800 mg, 500-count bottle, Rx Only, Marketed by GSMS, Incorporated, Camarillo, CA 93012 USA, NDC 51407-841-05](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0205-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g), Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA ](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0201-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefdinir 300MG, capsules, 20-count bottle, Rx only, Manufactured by Alkem Laboratories, Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320, NDC 71205-576-](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0224-2027") | keyword rule |
+| 1 | high | new | US FDA | [Class II recall: Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-0526-4), Rx only, Manufactured by: Aurobindo Pharma LTD, Hyderabad-500 032 India; Distributed by: Redpharm ](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0226-2027") | keyword rule |
+| 2 | medium | new | US FDA | [Class III recall: Vitamin D (Ergocalciferol Capsules, USP), 1250 mcg, 100 count, Rx only, Manufactured for: Bionpharma Inc., Princeton, NJ, 08540, NDC 69452-151-20](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0230-2027") | keyword rule |
+| 2 | medium | new | US FDA | [Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems](http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems) | keyword rule |
+| 2 | medium | new | US FDA | [Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340) | keyword rule |
+| 2 | medium | new | US FDA | [Early Alert: Philips Issues Correction for Allura and Azurion Systems](http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems) | keyword rule |
+| 2 | medium | revised | US FDA | [Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml) | keyword rule |
+| 2 | medium | new | UK MHRA | [Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines](https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines) | keyword rule |
+| 2 | medium | revised | UK MHRA | [COVID-19 test validation approved products](https://www.gov.uk/government/publications/covid-19-test-validation-approved-products) | keyword rule |
+| 2 | medium | new | UK MHRA | [Procurement at MHRA](https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/procurement) | keyword rule |
+| 2 | medium | new | Spain AEMPS | [La AEMPS informa del cese de comercialización y retirada del mercado de determinados lotes de pruebas rápidas de uso profesional Multidrog® para la detección de drogas en saliva](https://www.aemps.gob.es/informa/la-aemps-informa-del-cese-de-comercializacion-y-retirada-del-mercado-de-determinados-lotes-de-pruebas-rapidas-de-uso-profesional-multidrog-para-la-deteccion-de-drogas-en-saliva/) | keyword rule |
+| 2 | medium | revised | Spain AEMPS | [La AEMPS informa de la implementación de la primera fase de la información electrónica de producto (ePI) en la UE](https://www.aemps.gob.es/informa/la-aemps-informa-de-la-implementacion-de-la-primera-fase-de-la-informacion-electronica-de-producto-epi-en-la-ue/) | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by: Gra](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0202-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500mg, capsules, packaged in a) 10-count bottle (NDC 82868-095-10); and b) 30-count bottle (NDC 82868-095-30).; Repackaged from: Ascend Laboratories,](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0221-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500mg, capsules, packaged in a) 12-count bottle (NDC 71335-2976-1); b) 14-count bottle (NDC 71335-2685-01); c) 20-count bottle (NDC 63629-5740-1); d)](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0220-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 71205-672-14); b) 15 count bottle (NDC 71205-672-15); c) 20 count bottle (NDC 71205-672-20); d) ](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0211-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cefdinir, 300 mg capsules, packaged in a) 14 count bottle (NDC 67296-1448-7); b) 20 count bottle (NDC 67296-1448-2), Rx only, Manufactured by: Alkem Laboratorie](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0215-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500 mg, capsules, packaged in a) 10-count bottle (NDC 67296-0976-1); b) 14-count bottle (NDC 67296-0976-5); c) 20-count bottle (NDC 67296-0976-2); d)](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0212-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500mg, capsules, packaged in a) 14-count bottle (NDC 63629-7743-01); b) 20-count bottle (NDC 63629-7742-01); c) 21-count bottle (NDC 63629-7629-01); ](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0206-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 53002-2182-2); b) 20 count bottle (NDC 53002-2182-3); c) 21 count bottle (NDC 53002-2182-4); d) ](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0210-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500 mg capsules packaged in a)10 count bottle (NDC 82868-057-10); b) 20 count bottle (NDC 82868-057-20); c) 21 count bottle (NDC 82868-057-21); d) 28](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0209-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Prazosin Hydrochloride Capsules, USP, 5 mg, a) 100 capsules (NDC 76282-723-01) and b) 250 capsules (NDC 76282-723-25) per bottle, Rx only, manufactured by: Gran](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0203-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Anecream5 Lidocaine 5% Anorectal Cream, Net Wt. 30 grams, Dist by: Focus Health Group 5802 Kingston Pike, Knoxville TN 37919, NDC 24357-702-30](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0204-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cefdinir, 300 mg capsules, packaged in a) 14 count bottle (NDC 71205-224-14); b) 20 count bottle (NDC 71205-224-20), Rx only; Relabeled by: Proficient Rx LP, Th](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0214-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cefadroxil, 500 mg capsules, packaged in a) 14 count bottle (NDC 67296-0491-2); b) 20 count bottle (NDC 67296-0491-1) , Rx only, Manufactured By: Lupin Limited ](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0227-2027") | keyword rule |
+| 3 | low | new | US FDA | [Class II recall: Cephalexin 500mg, capsules, packaged in a) 14-count bottle (NDC 67296-0037-4); and b) 28-count bottle (NDC 67296-0037-7).Rx only, Mfg: Teva Pharmaceuticals USA ](https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0223-2027") | keyword rule |
