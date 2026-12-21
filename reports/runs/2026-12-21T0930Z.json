@@ -1,0 +1,158 @@
+{
+ "run_at": "2026-12-21T09:30Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.7,
+   "fail_streak": 54
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-publica-su-primer-informe-anual-de-vigilancia-de-productos-sanitarios-con-un-aumento-del-13-de-los-incidentes-notificados-en-2025/",
+   "title": "La AEMPS publica su primer Informe Anual de Vigilancia de Productos Sanitarios, con un aumento del 13 % de los incidentes notificados en 2025",
+   "published": "2026-12-21",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 21 de diciembre de 2026 Categoría: Productos sanitarios Referencia: PS, 52/2026 Durante 2025 se registraron 30.785 incidentes graves, se evaluaron 993 acciones correctivas de seguridad y se transmitieron 659 alertas a las comunidades autónomas Los implantes no activos concentraron el 53,9% de los incidentes notificados, seguidos de los productos electromédicos […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46908"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46908",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46908",
+    "relevance": "high",
+    "severity": 1,
+    "category": "safety_alert",
+    "english_title": "La AEMPS publica su primer Informe Anual de Vigilancia de Productos Sanitarios, con un aumento del 13 % de los incidentes notificados en 2025",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+   "title": "Medical devices given exceptional use authorisations",
+   "published": "2026-12-21",
+   "updated": "2026-12-21T09:06:28Z",
+   "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
+   "extra": {
+    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "format": "decision"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/medical-devices-given-exceptional-use-authorisations",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Medical devices given exceptional use authorisations",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/clinical-trials-for-medicines-modifying-a-clinical-trial-approval",
+   "title": "Clinical trials for medicines: modifying a clinical trial approval",
+   "published": "2026-12-21",
+   "updated": "2026-12-21T09:06:13Z",
+   "summary": "Guidance on the various types of modifications that can be made to a clinical trial approval.",
+   "extra": {
+    "native_id": "/guidance/clinical-trials-for-medicines-modifying-a-clinical-trial-approval",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/clinical-trials-for-medicines-modifying-a-clinical-trial-approval",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/clinical-trials-for-medicines-modifying-a-clinical-trial-approval",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Clinical trials for medicines: modifying a clinical trial approval",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-actualiza-la-higea-herramienta-de-informacion-farmacogenomica/",
+   "title": "La AEMPS actualiza la HIGEA (Herramienta de Información Farmacogenómica)",
+   "published": "2026-12-18",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 18 de diciembre de 2026 Categoría: medicamentos de uso humano Referencia: MUH, 13/2026 Se incorporan los niveles de recomendación para facilitar la interpretación de la información farmacogenómica. La actualización incluye nuevas autorizaciones y cambios en fichas técnicas desde julio de 2025. La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46925"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46925",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46925",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS actualiza la HIGEA (Herramienta de Información Farmacogenómica)",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}

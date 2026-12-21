@@ -10,14 +10,14 @@
  },
  "cdsco_notices": {
   "authority": "India CDSCO",
-  "fail_streak": 53,
+  "fail_streak": 54,
   "items": 0,
   "ok": false,
   "problems": [
    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
    "only 0 items (min 5)"
   ],
-  "seconds": 60.5,
+  "seconds": 60.7,
   "source": "cdsco_notices"
  },
  "fda_medwatch": {
@@ -26,7 +26,7 @@
   "items": 20,
   "ok": true,
   "problems": [],
-  "seconds": 0.2,
+  "seconds": 0.1,
   "source": "fda_medwatch"
  },
  "fda_recalls": {
@@ -44,7 +44,7 @@
   "items": 50,
   "ok": true,
   "problems": [],
-  "seconds": 0.3,
+  "seconds": 0.2,
   "source": "mhra_govuk"
  }
 }
