@@ -1,0 +1,235 @@
+{
+ "run_at": "2026-12-22T20:30Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.8,
+   "fail_streak": 57
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/exceptional-use-authorisation",
+   "title": "Exceptional Use Authorisation",
+   "published": "2026-12-22",
+   "updated": "2026-12-22T17:50:58Z",
+   "summary": "How to apply for an exceptional use authorisation to place medical devices on the UK market.",
+   "extra": {
+    "native_id": "/guidance/exceptional-use-authorisation",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/exceptional-use-authorisation",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/exceptional-use-authorisation",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Exceptional Use Authorisation",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
+   "title": "Field Safety Notices: 14 to 18 December 2026",
+   "published": "2026-12-22",
+   "updated": "2026-12-22T16:59:28Z",
+   "summary": "List of Field Safety Notices from 14 to 18 December 2026.",
+   "extra": {
+    "native_id": "/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Field Safety Notices: 14 to 18 December 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-december-2026",
+   "title": "MHRA Safety Roundup: December 2026",
+   "published": "2026-12-22",
+   "updated": "2026-12-22T14:01:03Z",
+   "summary": "Summary of the latest safety advice for medicines and medical device users",
+   "extra": {
+    "native_id": "/drug-device-alerts/mhra-safety-roundup-december-2026",
+    "format": "medical_safety_alert"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/drug-device-alerts/mhra-safety-roundup-december-2026",
+   "assessment": {
+    "id": "mhra_govuk:/drug-device-alerts/mhra-safety-roundup-december-2026",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "MHRA Safety Roundup: December 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
+   "title": "Our governance - Medicines and Healthcare products Regulatory Agency",
+   "published": "2026-12-22",
+   "updated": "2026-12-22T09:52:17Z",
+   "summary": "The main decision-making, executive and managerial bodies at the Medicines and Healthcare products Regulatory Agency (MHRA).",
+   "extra": {
+    "native_id": "/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
+    "format": "our_governance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
+   "assessment": {
+    "id": "mhra_govuk:/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Our governance - Medicines and Healthcare products Regulatory Agency",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-del-problema-de-suministro-del-medicamento-xenpozyme-polvo-para-concentrado-para-solucion-para-perfusion/",
+   "title": "La AEMPS informa del problema de suministro del medicamento Xenpozyme polvo para concentrado para solución para perfusión",
+   "published": "2026-12-22",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 22 de diciembre de 2026 Categoría: medicamentos de uso humano, problemas de suministro Referencia: ICM (CONT), 15/2026 Sanofi Aventis ha comunicado que el problema comenzará en enero de 2027 y se prolongará hasta mediados de 2030 El desabastecimiento afectará a todos los países de la Unión Europea donde está comercializado, […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46956"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46956",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46956",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS informa del problema de suministro del medicamento Xenpozyme polvo para concentrado para solución para perfusión",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-problemas-de-seguridad-y-perdida-de-senal-en-las-aplicaciones-para-la-diabetes-freestyle-libre-3-y-libre-de-abbott/",
+   "title": "La AEMPS informa de problemas de seguridad y pérdida de señal en las aplicaciones para la diabetes FreeStyle Libre 3 y Libre de Abbott",
+   "published": "2026-12-22",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 22 de diciembre de 2026 Categoría: productos sanitarios, seguridad Referencia: PS, 54/2026 Determinadas versiones de software de las aplicaciones FreeStyle Libre 3 y Libre presentan una vulnerabilidad de seguridad y problemas de pérdida de señal permanente con el sensor La actualización de las aplicaciones a la versión más reciente soluciona […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46953"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46953",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46953",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "La AEMPS informa de problemas de seguridad y pérdida de señal en las aplicaciones para la diabetes FreeStyle Libre 3 y Libre de Abbott",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-del-cese-de-comercializacion-y-retirada-del-mercado-de-determinados-lotes-de-pruebas-rapidas-de-uso-profesional-multidrog-para-la-deteccion-de-drogas-en-saliva/",
+   "title": "La AEMPS informa del cese de comercialización y retirada del mercado de determinados lotes de pruebas rápidas de uso profesional Multidrog para la detección de drogas en saliva",
+   "published": "2026-12-21",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 21 de diciembre de 2026 Categoría: productos sanitarios Referencia: PS, 53/2026 La medida se debe a que determinados lotes han sido comercializados por el importador como productos sanitarios para diagnóstico in vitro destinados al autodiagnóstico, cuando su uso es exclusivamente profesional El fabricante ha confirmado que los productos son únicamente […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46943"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46943",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46943",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "La AEMPS informa del cese de comercialización y retirada del mercado de determinados lotes de pruebas rápidas de uso profesional Multidrog para la detección de drogas en saliva",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
