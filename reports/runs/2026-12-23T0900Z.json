@@ -1,0 +1,131 @@
+{
+ "run_at": "2026-12-23T09:00Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 19.4,
+   "fail_streak": 58
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+   "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+   "published": "2026-12-22",
+   "updated": "",
+   "summary": "The Cardiosave IABP may contain incorrectly installed capacitors that could lead to the inability to start therapy or an interruption of ongoing therapy.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
+   "title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
+   "published": "2026-12-22",
+   "updated": "",
+   "summary": "Various defects – including image flickering and inaccurate “Roadmap” anatomical reference – causing delay in diagnosis/treatment and/or procedural complications",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+   "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+   "published": "2026-12-22",
+   "updated": "",
+   "summary": "The FDA is evaluating safety concerns with the use of Shark CryoGlow and Shark CryoGlow Plus LED face mask devices",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
