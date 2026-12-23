@@ -1,24 +1,23 @@
-# Health Authority Watch: run 2026-12-23T09:00Z
+# Health Authority Watch: run 2026-12-23T20:07Z
 
-Classifier: `rules` · items tracked: 402
+Classifier: `rules` · items tracked: 403
 
 ## Source health
 
 | Source | Authority | Items | Time (s) | Status |
 |---|---|---|---|---|
-| fda_recalls | US FDA | 100 | 0.3 | OK |
-| fda_medwatch | US FDA | 20 | 0.1 | OK |
+| fda_recalls | US FDA | 100 | 0.7 | OK |
+| fda_medwatch | US FDA | 20 | 0.2 | OK |
 | mhra_govuk | UK MHRA | 50 | 0.3 | OK |
-| aemps_es | Spain AEMPS | 30 | 1.2 | OK |
-| cdsco_notices | India CDSCO | 0 | 19.4 | FAIL (collect failed: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/
+| aemps_es | Spain AEMPS | 30 | 13.3 | OK |
+| cdsco_notices | India CDSCO | 0 | 60.5 | FAIL (collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/", waiting until "networkidle"
-; only 0 items (min 5)) x58 |
+; only 0 items (min 5)) x59 |
 
-## New and revised (3)
+## New and revised (2)
 
 | Severity | Relevance | Status | Authority | Title (English) | Why |
 |---|---|---|---|---|---|
-| 2 | medium | new | US FDA | [Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump](http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon) | keyword rule |
-| 2 | medium | new | US FDA | [Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems](http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems) | keyword rule |
-| 2 | medium | new | US FDA | [Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication](http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety) | keyword rule |
+| 2 | medium | revised | UK MHRA | [COVID-19 test validation approved products](https://www.gov.uk/government/publications/covid-19-test-validation-approved-products) | keyword rule |
+| 2 | medium | new | Spain AEMPS | [La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador](https://www.aemps.gob.es/informa/la-comision-europea-publica-el-primer-informe-de-evaluacion-clinica-conjunta-en-el-que-la-aemps-ha-participado-como-coevaluador/) | keyword rule |

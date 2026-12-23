@@ -1,0 +1,107 @@
+{
+ "run_at": "2026-12-23T20:07Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.7,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 13.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.5,
+   "fail_streak": 59
+  }
+ ],
+ "changes": [
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/covid-19-test-validation-approved-products",
+   "title": "COVID-19 test validation approved products",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T16:36:45Z",
+   "summary": "Find out which COVID-19 test products have been approved.",
+   "extra": {
+    "native_id": "/government/publications/covid-19-test-validation-approved-products",
+    "format": "guidance"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/covid-19-test-validation-approved-products",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/covid-19-test-validation-approved-products",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "COVID-19 test validation approved products",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-comision-europea-publica-el-primer-informe-de-evaluacion-clinica-conjunta-en-el-que-la-aemps-ha-participado-como-coevaluador/",
+   "title": "La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador",
+   "published": "2026-12-23",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 23 de diciembre de 2024 Categoría: medicamentos de uso humano, HTA Referencia: MUH, 15/2026 La Agencia refuerza su papel europeo en la evaluación de tecnologías sanitarias al participar en esta evaluación para el tratamiento dirigido a pacientes adultos con cáncer de pulmón no microcítico Asimismo, la CE ha publicado dos […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46959"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46959",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46959",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
