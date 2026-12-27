@@ -1,23 +1,26 @@
 {
  "aemps_es": {
   "authority": "Spain AEMPS",
-  "fail_streak": 0,
-  "items": 30,
-  "ok": true,
-  "problems": [],
-  "seconds": 13.1,
+  "fail_streak": 1,
+  "items": 0,
+  "ok": false,
+  "problems": [
+   "collect failed: https://www.aemps.gob.es/feed/: ReadTimeout",
+   "only 0 items (min 5)"
+  ],
+  "seconds": 98.1,
   "source": "aemps_es"
  },
  "cdsco_notices": {
   "authority": "India CDSCO",
-  "fail_streak": 66,
+  "fail_streak": 67,
   "items": 0,
   "ok": false,
   "problems": [
    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
    "only 0 items (min 5)"
   ],
-  "seconds": 60.6,
+  "seconds": 60.8,
   "source": "cdsco_notices"
  },
  "fda_medwatch": {
@@ -26,7 +29,7 @@
   "items": 20,
   "ok": true,
   "problems": [],
-  "seconds": 0.1,
+  "seconds": 0.2,
   "source": "fda_medwatch"
  },
  "fda_recalls": {
@@ -35,7 +38,7 @@
   "items": 100,
   "ok": true,
   "problems": [],
-  "seconds": 0.4,
+  "seconds": 0.3,
   "source": "fda_recalls"
  },
  "mhra_govuk": {
@@ -44,7 +47,7 @@
   "items": 50,
   "ok": true,
   "problems": [],
-  "seconds": 0.9,
+  "seconds": 0.3,
   "source": "mhra_govuk"
  }
 }
