@@ -1,0 +1,131 @@
+{
+ "run_at": "2026-12-28T23:55Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.0,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 5.6,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.6,
+   "fail_streak": 69
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+   "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
+   "published": "2026-12-28",
+   "updated": "",
+   "summary": "VTI Valved Tearaway Introducers manufactured by Galt may not split as intended because of a manufacturing defect.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+   "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
+   "published": "2026-12-28",
+   "updated": "",
+   "summary": "2 software workflow issues: discrepancy between patient and program parameters and premature medication delivery",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-retira-el-producto-viltalfer-por-contener-tadalafilo-y-sildenafilo-y-no-declararlo/",
+   "title": "La AEMPS retira el producto Viltalfer por contener tadalafilo y sildenafilo y no declararlo",
+   "published": "2026-12-28",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 28 de diciembre de 2026 Categoría: medicamentos de uso humano, medicamentos ilegales Referencia: ICM (MI), 07/2026 El producto contiene estos principios activos que le confieren la condición legal de medicamento y cuya presencia no se declara en el etiquetado El sildenafilo y el tadalafilo están indicados en el tratamiento de […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46967"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46967",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46967",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS retira el producto Viltalfer por contener tadalafilo y sildenafilo y no declararlo",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
