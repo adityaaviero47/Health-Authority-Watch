@@ -1,0 +1,157 @@
+{
+ "run_at": "2026-12-29T21:28Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.5,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.8,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.6,
+   "fail_streak": 71
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "fda_medwatch",
+   "authority": "US FDA",
+   "language": "en",
+   "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
+   "title": "Early Alert: Boston Scientific Removes WATCHMAN FLX Left Atrial Appendage Closure Device with Delivery System",
+   "published": "2026-12-29",
+   "updated": "",
+   "summary": "Certain WATCHMAN FLX delivery sheaths may shed material fragments during use due to manufacturing issue.",
+   "extra": {
+    "native_id": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery"
+   },
+   "watch": {},
+   "item_id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
+   "assessment": {
+    "id": "fda_medwatch:http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "safety_alert",
+    "english_title": "Early Alert: Boston Scientific Removes WATCHMAN FLX Left Atrial Appendage Closure Device with Delivery System",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+   "title": "Don't let weight-loss quick fixes be a fast track to dangerous side-effects",
+   "published": "2026-12-29",
+   "updated": "2026-12-29T10:07:04Z",
+   "summary": "MHRA warns of the dangers of purchasing weight-loss products from unregulated online sellers.",
+   "extra": {
+    "native_id": "/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+    "format": "press_release"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+   "assessment": {
+    "id": "mhra_govuk:/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Don't let weight-loss quick fixes be a fast track to dangerous side-effects",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-retirada-de-determinados-circuitos-respiratorios-y-tubuladuras-de-alma-lisa-por-riesgo-de-desconexion-de-sus-conectores/",
+   "title": "La AEMPS informa de la retirada de determinados circuitos respiratorios y tubuladuras de alma lisa por riesgo de desconexión de sus conectores",
+   "published": "2026-12-29",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 29 de diciembre de 2026 Categoría: productos sanitarios, seguridad Referencia: PS, 57/2026 El fabricante Intersurgical está retirando determinadas referencias y lotes de estos productos debido a un defecto de fabricación que puede provocar la desconexión de los conectores flexibles La desconexión de los conectores podría reducir o interrumpir el soporte […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46988"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46988",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46988",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "recall",
+    "english_title": "La AEMPS informa de la retirada de determinados circuitos respiratorios y tubuladuras de alma lisa por riesgo de desconexión de sus conectores",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/boletin-sobre-medicamentos-veterinarios-octubre-diciembre-2026/",
+   "title": "Boletín sobre Medicamentos Veterinarios. Octubre-diciembre 2026",
+   "published": "2026-12-29",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 29 de diciembre de 2026 NIPO: 134-24-004-2 El 56º Boletín sobre Medicamentos Veterinarios de los meses de octubre, noviembre y diciembre de 2026, publicado por la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), incluye nueva información o modificaciones sobre autorizaciones de comercialización iniciales de medicamentos veterinarios aprobados, así como […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46986"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46986",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46986",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Boletín sobre Medicamentos Veterinarios. Octubre-diciembre 2026",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
