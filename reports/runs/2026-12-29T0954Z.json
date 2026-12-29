@@ -1,0 +1,81 @@
+{
+ "run_at": "2026-12-29T09:54Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.6,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 22.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 61.8,
+   "fail_streak": 70
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-acerca-a-la-ciudadania-informacion-sobre-los-kits-de-autotoma-de-muestras/",
+   "title": "La AEMPS acerca a la ciudadanía información sobre los kits de autotoma de muestras",
+   "published": "2026-12-29",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 29 de diciembre de 2026 Categoría: productos sanitarios Referencia: PS, 56/2026 La Agencia ofrece información práctica sobre estos kits para la recogida de muestras biológicas, cómo deben utilizarse y qué precauciones hay que tener en cuenta La AEMPS también ha publicado información sobre los requisitos aplicables a estos productos, dirigida […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46982"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46982",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46982",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS acerca a la ciudadanía información sobre los kits de autotoma de muestras",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
