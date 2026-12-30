@@ -1,0 +1,184 @@
+{
+ "run_at": "2026-12-30T20:51Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.4,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.5,
+   "fail_streak": 73
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/guidance/clinical-trials-regulations-webinar-recordings",
+   "title": "Clinical Trials Regulations webinar recordings",
+   "published": "2026-12-30",
+   "updated": "2026-12-30T11:28:27Z",
+   "summary": "Webinar recordings providing information about plans for implementing the new Clinical Trial Regulations.",
+   "extra": {
+    "native_id": "/guidance/clinical-trials-regulations-webinar-recordings",
+    "format": "detailed_guide"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/guidance/clinical-trials-regulations-webinar-recordings",
+   "assessment": {
+    "id": "mhra_govuk:/guidance/clinical-trials-regulations-webinar-recordings",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Clinical Trials Regulations webinar recordings",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/collections/mhra-conferences-and-events",
+   "title": "Conferences and events",
+   "published": "2026-12-30",
+   "updated": "2026-12-30T11:28:23Z",
+   "summary": "MHRA conferences and events",
+   "extra": {
+    "native_id": "/government/collections/mhra-conferences-and-events",
+    "format": "document_collection"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/collections/mhra-conferences-and-events",
+   "assessment": {
+    "id": "mhra_govuk:/government/collections/mhra-conferences-and-events",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Conferences and events",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "revised",
+   "source_id": "mhra_govuk",
+   "authority": "UK MHRA",
+   "language": "en",
+   "url": "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
+   "title": "MHRA Women’s Health Programme 2026-2030",
+   "published": "2026-12-30",
+   "updated": "2026-12-30T11:28:20Z",
+   "summary": "The Women’s Health Programme supports better evidence and regulation of medicines and medical devices to improve health outcomes for women.",
+   "extra": {
+    "native_id": "/government/publications/mhra-womens-health-programme-2026-2030",
+    "format": "corporate_report"
+   },
+   "watch": {},
+   "item_id": "mhra_govuk:/government/publications/mhra-womens-health-programme-2026-2030",
+   "assessment": {
+    "id": "mhra_govuk:/government/publications/mhra-womens-health-programme-2026-2030",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "MHRA Women’s Health Programme 2026-2030",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-publicacion-del-reglamento-2026-2655-del-parlamento-y-del-consejo-europeo-que-modifica-al-reglamento-1223-2009-sobre-productos-cosmeticos/",
+   "title": "La AEMPS informa de la publicación del Reglamento 2026/2655 del Parlamento y del Consejo Europeo que modifica al Reglamento 1223/2009 sobre productos cosméticos",
+   "published": "2026-12-30",
+   "updated": "",
+   "summary": "Generar PDF Fecha de publicación: 30 de diciembre de 2026 Categoría: cosméticos Referencia: COS, 23/2026 El Parlamento y el Consejo Europeo publicaron el pasado 29 de diciembre el Reglamento 2026/2655 por el que se modifican los Reglamentos 1272/2008, 1223/2009, 2019/1009 y 2024/2865 Este reglamento tiene como objeto simplificar determinados requisitos y procedimientos aplicables a los productos […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46999"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46999",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46999",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "La AEMPS informa de la publicación del Reglamento 2026/2655 del Parlamento y del Consejo Europeo que modifica al Reglamento 1223/2009 sobre productos cosméticos",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  },
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/la-aemps/sesion-informativa-sobre-el-nuevo-reglamento-ue-2026-2655-que-modifica-el-reglamento-de-productos-cosmeticos/",
+   "title": "Sesión informativa sobre el nuevo Reglamento (UE) 2026/2655, que modifica el reglamento de productos cosméticos",
+   "published": "2026-12-30",
+   "updated": "",
+   "summary": "Fecha de publicación: 30 de diciembre de 2026 La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) celebrará el próximo 18 de febrero de 2027 una sesión informativa online sobre las modificaciones que el Reglamento del Consejo y del Parlamento (UE) 2026/2655 establece en el Reglamento 1223/2009. El objetivo de la sesión es presentar las […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=47001"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=47001",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=47001",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "Sesión informativa sobre el nuevo Reglamento (UE) 2026/2655, que modifica el reglamento de productos cosméticos",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
