@@ -1,0 +1,81 @@
+{
+ "run_at": "2027-01-01T10:05Z",
+ "model": "rules",
+ "health": [
+  {
+   "source": "fda_recalls",
+   "authority": "US FDA",
+   "items": 100,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "fda_medwatch",
+   "authority": "US FDA",
+   "items": 20,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.1,
+   "fail_streak": 0
+  },
+  {
+   "source": "mhra_govuk",
+   "authority": "UK MHRA",
+   "items": 50,
+   "ok": true,
+   "problems": [],
+   "seconds": 0.2,
+   "fail_streak": 0
+  },
+  {
+   "source": "aemps_es",
+   "authority": "Spain AEMPS",
+   "items": 30,
+   "ok": true,
+   "problems": [],
+   "seconds": 1.3,
+   "fail_streak": 0
+  },
+  {
+   "source": "cdsco_notices",
+   "authority": "India CDSCO",
+   "items": 0,
+   "ok": false,
+   "problems": [
+    "collect failed: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/\", waiting until \"networkidle\"\n",
+    "only 0 items (min 5)"
+   ],
+   "seconds": 60.7,
+   "fail_streak": 76
+  }
+ ],
+ "changes": [
+  {
+   "status": "new",
+   "source_id": "aemps_es",
+   "authority": "Spain AEMPS",
+   "language": "es",
+   "url": "https://www.aemps.gob.es/la-aemps/xviii-jornadas-de-inspeccion-farmaceutica/",
+   "title": "XVIII Jornadas de Inspección Farmacéutica",
+   "published": "2027-01-01",
+   "updated": "",
+   "summary": "Fecha de publicación: 01 de enero de 2027 Fecha y lugar de celebración Bilbao (País Vasco) – 6 y 7 de mayo de 2027 Miembros de los Comités de Honor, Científico y Organizador Programa Carta de presentación Programa Formato para la presentación de resúmenes de comunicaciones orales y/o posters Inscripción Para inscribirte, puedes realizarlo en […]",
+   "extra": {
+    "native_id": "https://www.aemps.gob.es/?p=46993"
+   },
+   "watch": {},
+   "item_id": "aemps_es:https://www.aemps.gob.es/?p=46993",
+   "assessment": {
+    "id": "aemps_es:https://www.aemps.gob.es/?p=46993",
+    "relevance": "medium",
+    "severity": 2,
+    "category": "other",
+    "english_title": "XVIII Jornadas de Inspección Farmacéutica",
+    "reason": "keyword rule",
+    "by": "rules"
+   }
+  }
+ ]
+}
